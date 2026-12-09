@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/
+*.db
+*.sqlite
+*.csv
+*.json
+*.xlsx
+*.pdf
+Untitled.ipynb
+.DS_Store
